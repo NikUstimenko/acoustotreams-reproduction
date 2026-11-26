@@ -1,4 +1,4 @@
-# acoustotreams manuscript reproduction
+# Supporting code and data for the acoustotreams manuscript
 
 Python scripts and precomputed data for reproducing the figures and code examples of the manuscript:
 
