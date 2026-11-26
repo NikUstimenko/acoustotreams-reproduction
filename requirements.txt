@@ -1,0 +1,9 @@
+# Install with: python -m pip install -r requirements.txt
+# NumPy and SciPy platform/version constraints are supplied by acoustotreams.
+acoustotreams==0.2.53
+treams==0.4.7
+numpy
+scipy
+matplotlib>=3.6
+h5py
+joblib>=1.3
