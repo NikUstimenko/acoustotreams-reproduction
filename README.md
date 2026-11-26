@@ -83,7 +83,7 @@ Distances are in metres, frequencies in hertz, mass densities in kg/m<sup>3</sup
 
 ## Declaration of generative AI and AI-assisted technologies
 
-OpenAI ChatGPT (5.6-Sol and 6.1-Sol) was used in order to assist with the creation, development, and debugging of these scripts.
+OpenAI ChatGPT (5.6-Sol and 6.1-Sol) was used in order to assist with the creation, development, and debugging of these scripts. After using this tool, the content was reviewed and edited as needed.
 
 ## Citation
 
